@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">MySimpleApp</string>
+    <string name="hello">سلام! 😄</string>
+    <string name="counter_value">شمارش: %1$d</string>
+    <string name="plasma_title">Plasma</string>
+</resources>
